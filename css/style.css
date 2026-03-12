@@ -1,0 +1,74 @@
+:root {
+--verde-floresta:#d96c3b;
+--areia:#f5f1e6;
+--terracota:#d96c3b;
+--texto: #222 ;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Arial;
+background:var(--areia);
+color:var(--texto);
+}
+
+header{
+background:var(--verde-floresta);
+padding:1rem;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:0 10px;
+}
+
+nav a:hover{
+color:var(--terracota);
+}
+
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+}
+
+.btn{
+background:var(--terracota);
+color:white;
+padding:10px;
+border:none;
+cursor:pointer;
+}
+
+.grid-destinos{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+margin-top:20px;
+}
+
+.card{
+background:white;
+padding:1rem;
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.05);
+}
+
+.input-error{
+border:2px solid red;
+}
